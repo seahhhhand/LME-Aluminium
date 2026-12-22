@@ -1,1 +1,1 @@
-window.LME_STATUS={"checkedAt":"2026-12-21T19:43:18.173Z","ok":true,"changed":false,"dataUpdatedAt":"2026-12-21T02:29:59.486Z","latest":"2026-12-18","fxOk":true,"fxLatest":"2026-12-21","fxSource":"K","eximOk":true};
+window.LME_STATUS={"checkedAt":"2026-12-22T02:00:19.998Z","ok":true,"changed":true,"dataUpdatedAt":"2026-12-22T02:00:22.513Z","latest":"2026-12-21","fxOk":true,"fxLatest":"2026-12-21","fxSource":"K","eximOk":false,"eximMessage":"접속 실패(fetch failed)"};
