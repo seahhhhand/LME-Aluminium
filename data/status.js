@@ -1,1 +1,1 @@
-window.LME_STATUS={"checkedAt":"2026-12-30T22:23:41.031Z","ok":true,"changed":false,"dataUpdatedAt":"2026-12-30T08:30:06.329Z","latest":"2026-12-29","fxOk":true,"fxLatest":"2026-12-30","fxSource":"K","eximOk":true};
+window.LME_STATUS={"checkedAt":"2026-12-31T02:57:11.837Z","ok":true,"changed":true,"dataUpdatedAt":"2026-12-31T02:57:23.549Z","latest":"2026-12-30","fxOk":true,"fxLatest":"2026-12-30","fxSource":"K","eximOk":false,"eximMessage":"접속 실패(시간 초과, 해외 접속 차단 가능성)"};
